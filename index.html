@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>What's My Bobblehead Worth? Scan &amp; Value Any Bobblehead | iOS</title>
-<meta name="description" content="Bobblehead Scanner identifies any bobblehead from one photo and shows what sellers are asking for it right now on eBay. Stadium giveaways, vintage nodders, limited editions. First 5 scans free on iOS.">
+<title>What's My Bobblehead Worth? Bobblehead Scanner for iPhone</title>
+<meta name="description" content="Identify a bobblehead from one photo and see what sellers are asking on eBay now. Stadium giveaways, vintage nodders and more. First 5 scans free.">
 <link rel="canonical" href="https://bchris97.github.io/bobblehead-scanner-site/">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -28,6 +28,7 @@
 <meta name="twitter:image" content="https://bchris97.github.io/bobblehead-scanner-site/assets/og-image.png">
 <meta name="twitter:image:alt" content="Bobblehead Scanner: know what your bobblehead is worth. First 5 scans free.">
 <meta name="theme-color" content="#0B0D11">
+<meta name="apple-itunes-app" content="app-id=6777501965">
 
 <script type="application/ld+json">
 {
@@ -335,6 +336,15 @@
   .step p { color: var(--ink-2); font-size: 14.5px; }
   @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
 
+  /* Screenshots */
+  #screens .sec-head a { color: var(--accent); }
+  .shots { display: flex; justify-content: center; gap: 22px; }
+  .shots img { width: 250px; height: auto; border-radius: 22px; border: 1px solid var(--border-strong); }
+  @media (max-width: 860px) {
+    .shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+    .shots img { flex: 0 0 auto; width: 220px; scroll-snap-align: center; }
+  }
+
   /* Facts */
   .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; max-width: 780px; margin: 0 auto; }
   .fact {
@@ -502,15 +512,15 @@
       </svg>
       Bobblehead<br>Scanner
     </a>
-    <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6777501965?ct=web_nav&amp;mt=8">Get the app</a>
+    <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6777501965?pt=128860059&amp;ct=web_nav&amp;mt=8">Get the app</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <span class="eyebrow">iOS App</span>
-    <h1>Know what your<br><em>bobblehead is worth.</em></h1>
-    <p class="lede">Point your camera at any bobblehead. Get an instant ID with player, team, year and edition, plus what sellers are asking for it right now.</p>
+    <span class="eyebrow">Bobblehead scanner for iPhone</span>
+    <h1>What is my<br><em>bobblehead worth?</em></h1>
+    <p class="lede">Take one photo. Bobblehead Scanner identifies the player, team and edition, then shows what sellers are asking for it right now.</p>
 
     <div class="scanner" role="img" aria-label="A bobblehead being scanned inside a camera frame, resolving to a price">
       <svg class="frame" viewBox="0 0 280 280" fill="none" aria-hidden="true">
@@ -545,7 +555,7 @@
     </div>
 
     <div class="cta-row">
-      <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6777501965?ct=web_hero&amp;mt=8">Download on the App Store</a>
+      <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6777501965?pt=128860059&amp;ct=web_hero&amp;mt=8">Download on the App Store</a>
       <span class="free-note">First 5 scans free · No account</span>
     </div>
 
@@ -563,7 +573,7 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">How it works</span>
-      <h2 id="how-h">One photo, three seconds</h2>
+      <h2 id="how-h">How to identify a bobblehead from a photo</h2>
     </div>
     <div class="steps">
       <div class="step">
@@ -581,6 +591,21 @@
         <h3>Catalog the collection</h3>
         <p>Save it with its value and a photo thumbnail, then watch your shelf's total add up. Pro backs the whole collection up to the cloud automatically.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="screens" aria-labelledby="screens-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Inside the app</span>
+      <h2 id="screens-h">From photo to value to collection</h2>
+      <p>New to this? Start with the guide: <a href="guides/is-my-bobblehead-valuable/">how to tell if your bobblehead is valuable</a>.</p>
+    </div>
+    <div class="shots" role="group" aria-label="App screenshots" tabindex="0">
+      <img src="assets/screen-camera.webp" width="552" height="1199" loading="lazy" decoding="async" alt="Scanning a George Brett bobblehead with the camera in Bobblehead Scanner">
+      <img src="assets/screen-result.webp" width="552" height="1199" loading="lazy" decoding="async" alt="Scan result identifying a 2015 Salvador Perez stadium giveaway bobblehead with low, average and high asking prices">
+      <img src="assets/screen-collection.webp" width="552" height="1199" loading="lazy" decoding="async" alt="Bobblehead collection list with a value for each bobblehead and a total">
     </div>
   </div>
 </section>
@@ -692,7 +717,7 @@
       <div class="result" id="result" aria-live="polite"></div>
 
       <div class="tool-cta">
-        <a href="https://apps.apple.com/app/apple-store/id6777501965?ct=web_tool&amp;mt=8">Want the actual number? Scan it free →</a>
+        <a href="https://apps.apple.com/app/apple-store/id6777501965?pt=128860059&amp;ct=web_tool&amp;mt=8">Want the actual number? Scan it free →</a>
       </div>
       <p class="tool-note">A rule-of-thumb score, not an appraisal. Only a search of real listings for your exact item tells you what it is worth.</p>
       <p class="tool-note"><a href="guides/is-my-bobblehead-valuable/">Read the full guide: how to tell if your bobblehead is valuable &rarr;</a></p>
@@ -783,7 +808,7 @@
 <footer>
   <div class="wrap">
     <div class="cta-row">
-      <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6777501965?ct=web_footer&amp;mt=8">Download Bobblehead Scanner</a>
+      <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6777501965?pt=128860059&amp;ct=web_footer&amp;mt=8">Download Bobblehead Scanner</a>
     </div>
     <div class="foot-links">
       <a href="guides/is-my-bobblehead-valuable/">Value Guide</a>
